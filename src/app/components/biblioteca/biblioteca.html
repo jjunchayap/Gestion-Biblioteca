@@ -1,14 +1,19 @@
 <div class="biblioteca">
-  <h1>Lista de Libros/h1>
-  <p>Bienvenido a la sección de la biblioteca. Aquí puedes gestionar tus libros y recursos.</p> 
+  <h1>Lista de Libros</h1>
+    <p>Bienvenido a la sección de la biblioteca. Aquí puedes gestionar tus libros y recursos.</p>
 
-<div    class="libros-grid">
-    <div *ngFor="Let libros of libros" class="libro-card">
-        <h2>{{libro.titulo}}</h2>
-        <p><strong>Autor:</strong> {{libro.autor}}</p>
-        <p><strong>Año:</strong> {{libro.anio}}</p>
-        <p><strong>Género:</strong> {{libro.genero}}</p>
-        <a [routerLink]="['/biblioteca', libro.id]" class="Ver Detalle-btn">Ver Detalle</a>
+    <div class="libros-grid">
+      @for (let libro of libros) {
+        <div class="libro-card">
+          <h2>{{libro.titulo}}</h2>
+          <p><strong>Autor:</strong> {{libro.autor}}</p>
+          <p><strong>Año:</strong> {{libro.anio}}</p>
+          <p><strong>Género:</strong> {{libro.genero}}</p>
+          <a [routerLink]="['/biblioteca', libro.id]" class="ver-detalle-btn">Ver Detalle</a>
+        </div>
+      }
+
     </div>
 
-</div>
+
+    <!-- Let libros of libros; track Let libros -->
