@@ -1,0 +1,135 @@
+.biblioteca {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    }
+.biblioteca h1 {
+    color: #2c3e50;
+    }
+.biblioteca ul {
+    list-style-type: none;
+    padding: 0;
+    }
+.biblioteca li {
+    background-color: #ecf0f1;
+    margin-bottom: 10px;
+    padding: 12px;
+    border-radius: 4px;
+    }
+.biblioteca a {
+    text-decoration: none;
+    color: #2980b9;
+    }
+.biblioteca a:hover {
+    text-decoration: underline;
+    }
+.biblioteca .libro-titulo {
+    font-weight: bold;
+    }
+.biblioteca .libro-autor {
+    color: #7f8c8d;
+    }
+.biblioteca .no-libros {
+    color: #e74c3c;
+    font-weight: bold;
+    }
+.biblioteca .footer {
+    margin-top: 20px;
+    font-size: 0.9em;
+    color: #95a5a6;
+    text-align: center;
+    }
+.biblioteca .footer a {
+    color: #2980b9;
+    }   
+.biblioteca .footer a:hover {
+    text-decoration: underline; 
+    }
+.biblioteca .highlight {
+    background-color: #f1c40f;
+    padding: 2px 4px;
+    border-radius: 2px;
+    }   
+.biblioteca .search-bar {
+    margin-bottom: 15px;
+    }
+.biblioteca .search-bar input {
+    padding: 8px;   
+    width: 100%;
+    box-sizing: border-box; 
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    }
+.biblioteca .search-bar input:focus {
+    border-color: #2980b9;  
+    outline: none;
+    }
+.biblioteca .categoria {
+    font-style: italic; 
+    color: #34495e;
+    }   
+.biblioteca .categoria::before {
+    content: "📚 ";
+    margin-right: 6px;
+    }
+.biblioteca .disponibilidad {
+    font-weight: bold;
+    }
+.biblioteca .disponible {
+    color: #27ae60;
+    }   
+.biblioteca .no-disponible {
+    color: #c0392b;
+    }
+.biblioteca .resaltar {
+    background-color: #e67e22;  
+    color: #fff;
+    padding: 2px 4px;
+    border-radius: 2px;
+    }
+.biblioteca .resaltar:hover {
+    background-color: #d35400;
+    }
+.biblioteca .info-adicional {
+    font-size: 0.85em;
+    color: #7f8c8d;
+    margin-top: 8px;
+    }
+.biblioteca .info-adicional strong {
+    color: #2c3e50; 
+    }   
+.biblioteca .boton-reservar {
+    background-color: #2980b9;  
+    color: #fff;
+    padding: 8px 12px; 
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    }
+.biblioteca .boton-reservar:hover {
+    background-color: #1c5980;  
+    }
+.biblioteca .mensaje-reserva {
+    margin-top: 10px;
+    color: #27ae60;
+    font-weight: bold;
+    }   
+.biblioteca .error-reserva {
+
+    margin-top: 10px;
+    color: #c0392b;
+    font-weight: bold;
+    }   
+.biblioteca .sin-resultados {
+    color: #e74c3c;
+    font-weight: bold;
+    }
+.biblioteca .loader {
+    border: 4px solid #f3f3f3;  
+    border-top: 4px solid #2980b9;  
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    animation: spin 2s linear infinite;
+    margin: 20px auto;
+    }

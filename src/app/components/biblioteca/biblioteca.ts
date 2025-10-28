@@ -1,12 +1,11 @@
-import { CommonModule } from '@angular/common';
+
 import { Component } from '@angular/core';
+import {RouterLink,} from '@angular/router';
 
-
-import { Router, RouterLink, RouterLinkActive } from '@angular/router';
 
 @Component({
   selector: 'app-biblioteca',
-  imports: [RouterLinkActive, RouterLink, CommonModule],
+  imports: [RouterLink],
   templateUrl: './biblioteca.html',
   styleUrl: './biblioteca.css',
 })

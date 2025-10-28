@@ -1,0 +1,14 @@
+.libro-detalle {
+  border: 1px solid #ccc;
+  padding: 16px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+.libro-detalle h2 {
+  margin-top: 0;
+  color: #333;
+}   
+.libro-no-encontrado {
+  color: red;
+  font-weight: bold;
+}  

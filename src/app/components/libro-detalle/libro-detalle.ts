@@ -1,15 +1,16 @@
 import { Component, OnInit } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
-import { loginRequest } from '../../../../../App-Rutas/src/app/intefaces/loginRequest';
+
+
 
 @Component({
   selector: 'app-libro-detalle',
   imports: [],
   templateUrl: './libro-detalle.html',
-  styleUrl: './libro-detalle.css',
+  styleUrls: ['./libro-detalle.css'],
 })
 export class LibroDetalle implements OnInit {
-  librosID: string | null = null;
+  librosID: string = '';
   libro: any = null;
 
    libros = [
@@ -20,20 +21,19 @@ export class LibroDetalle implements OnInit {
     { id: 5, titulo: 'Ficciones', autor: 'Jorge Luis Borges', descripcion: 'Una colección de cuentos que juegan con la realidad y la ficción, desafiando las convenciones narrativas.' },
   ];
 
-  constructor(private activatedRoute: ActivatedRoute, private router: Router)
+  constructor(private route: ActivatedRoute, private router: Router)
   {
-    const librosIdD = Number(this.activatedRoute.snapshot.paramMap.get('id'));
   }
 
   ngOnInit(): void {
-    this.librosID = this.activatedRoute.snapshot.paramMap.get('id');
-    this.buscaLibro();
+    this.librosID = this.route.snapshot.paramMap.get('id') || '';
+    this.buscarLibro();
 
   }
 
-  buscaLibro() {
-    const id = parseInt(this.librosID ?? '0');
-    this.libro = this.libros.find(l => l.id === id);
+  buscarLibro() {
+    const id = parseInt(this.librosID);
+    this.libro = this.libros.find(l=>l.id == id);
   
   }
   volver() {

@@ -1,12 +1,20 @@
 <div class="detalle-container">
   <h2>Detalle del Libros</h2>
-  
-  <div *ngIf="libro" class="libro-detalle"></div>
 
-  <div *ngIf="!libro" class="Libro.No-Encontrado">
-     <h3>Libro no Encontyrado</h3>
-    <p>El Libro con Libro con ID "{{ libro.ID}}" No encontrado en la biblioteca.</p>
-  </div>
+  @if (libro) {
+    <div class="libro-detalle">
+      <h3>{{ libro.titulo }}</h3>
+      <p><strong>Autor:</strong> {{ libro.autor }}</p>
+      <p><strong>Descripción:</strong> {{ libro.descripcion }}</p>
+    </div>
+  }
+
+  @if (!libro) {
+    <div class="Libro.No-Encontrado">
+      <h3>Libro no Encontyrado</h3>
+      <p>El Libro con Libro con ID "{{ libro.ID}}" No encontrado en la biblioteca.</p>
+    </div>
+  }
 
   <div class="acciones">
     <button (click)="volver()" class="btn-volver">Volver a la Biblioteca</button>

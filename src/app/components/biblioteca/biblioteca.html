@@ -3,12 +3,11 @@
     <p>Bienvenido a la sección de la biblioteca. Aquí puedes gestionar tus libros y recursos.</p>
 
     <div class="libros-grid">
-      @for (let libro of libros) {
+      @for (libro of libros; track libro.id) {
         <div class="libro-card">
           <h2>{{libro.titulo}}</h2>
           <p><strong>Autor:</strong> {{libro.autor}}</p>
-          <p><strong>Año:</strong> {{libro.anio}}</p>
-          <p><strong>Género:</strong> {{libro.genero}}</p>
+          <p><strong>Año:</strong> {{libro.titulo}}
           <a [routerLink]="['/biblioteca', libro.id]" class="ver-detalle-btn">Ver Detalle</a>
         </div>
       }
