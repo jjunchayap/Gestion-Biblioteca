@@ -14,12 +14,13 @@ export class LibroDetalle implements OnInit {
   libro: any = null;
 
    libros = [
-    { id: 1, titulo: 'Cien Años de Soledad', autor: 'Gabriel García Márquez', descripcion: 'Una novela que narra la historia de la familia Buendía a lo largo de varias generaciones en el pueblo ficticio de Macondo.' },
-    { id: 2, titulo: 'Don Quijote de la Mancha', autor: 'Miguel de Cervantes', descripcion: 'La historia de un hidalgo que se vuelve caballero andante y vive aventuras junto a su fiel escudero Sancho Panza.' },
-    { id: 3, titulo: 'La Sombra del Viento', autor: 'Carlos Ruiz Zafón', descripcion: 'Un joven encuentra un libro en un misterioso cementerio de libros olvidados y se ve envuelto en una trama de intriga literaria.' },
-    { id: 4, titulo: 'El Amor en los Tiempos del Cólera', autor: 'Gabriel García Márquez', descripcion: 'Una historia de amor que abarca varias décadas, explorando la vida de dos amantes que esperan reunirse.' },
-    { id: 5, titulo: 'Ficciones', autor: 'Jorge Luis Borges', descripcion: 'Una colección de cuentos que juegan con la realidad y la ficción, desafiando las convenciones narrativas.' },
+    { id: 1, titulo: 'Cien Años de Soledad', autor: 'Gabriel García Márquez', anio: 1967, genero: 'Realismo Mágico', disponibilidad: true, },
+    { id: 2, titulo: 'Don Quijote de la Mancha', autor: 'Miguel de Cervantes', anio: 1605, genero: 'Novela', disponibilidad: true, },
+    { id: 3, titulo: 'La Sombra del Viento', autor: 'Carlos Ruiz Zafón', anio: 2001, genero: 'Misterio', disponibilidad: false, },
+    { id: 4, titulo: 'El Amor en los Tiempos del Cólera', autor: 'Gabriel García Márquez', anio: 1985, genero: 'Romance', disponibilidad: true, },
+    { id: 5, titulo: 'Ficciones', autor: 'Jorge Luis Borges', anio: 1944, genero: 'Cuentos Cortos', disponibilidad: false, },
   ];
+    
 
   constructor(private route: ActivatedRoute, private router: Router)
   {

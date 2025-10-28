@@ -5,7 +5,10 @@
     <div class="libro-detalle">
       <h3>{{ libro.titulo }}</h3>
       <p><strong>Autor:</strong> {{ libro.autor }}</p>
-      <p><strong>Descripción:</strong> {{ libro.descripcion }}</p>
+      <p><strong>Titulo:</strong> {{ libro.titulo }}</p>
+      <p><strong>Año:</strong> {{ libro.anio }}</p>
+      <p><strong>Género:</strong> {{ libro.genero }}</p>
+      <p><strong>Disponibilidad:</strong> {{ libro.disponibilidad ? 'Disponible' : 'No Disponible' }}</p>
     </div>
   }
 
